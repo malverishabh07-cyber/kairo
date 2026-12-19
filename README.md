@@ -2,6 +2,9 @@
 
 **Think Faster. Learn Smarter.**
 
+- **Live App (Vercel):** https://kairo-tan-nine.vercel.app
+- **Repository:** https://github.com/malverishabh07-cyber/kairo
+
 A unified AI-powered study workspace built with TanStack Start, React, Tailwind CSS, and Supabase — combining a Dashboard, AI Assistant, Study Planner, Focus Timer, Quiz Generator, Resume Builder, Career Roadmap, and Analytics.
 
 ## Running Locally
