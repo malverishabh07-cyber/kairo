@@ -67,6 +67,15 @@ function resolveAiProvider(): AiProviderConfig | null {
     };
   }
 
+  const gatewayKey = getServerEnv("AI_GATEWAY_API_KEY") || getServerEnv("VERCEL_OIDC_TOKEN");
+  if (gatewayKey) {
+    return {
+      endpoint: "https://ai-gateway.vercel.sh/v1/chat/completions",
+      apiKey: gatewayKey,
+      model: getServerEnv("AI_GATEWAY_MODEL") || "google/gemini-2.5-flash",
+    };
+  }
+
   const lovableKey = getServerEnv("LOVABLE_API_KEY");
   if (lovableKey) {
     return {
