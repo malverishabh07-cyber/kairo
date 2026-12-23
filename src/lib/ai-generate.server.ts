@@ -54,7 +54,7 @@ function resolveAiProvider(): AiProviderConfig | null {
     return {
       endpoint: "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
       apiKey: geminiKey,
-      model: getServerEnv("GEMINI_MODEL") || "gemini-2.5-flash",
+      model: getServerEnv("GEMINI_MODEL") || "gemini-3.5-flash-lite",
     };
   }
 
